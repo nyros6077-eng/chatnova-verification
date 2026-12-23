@@ -17,16 +17,22 @@
           <span class="brand-mark" aria-hidden="true">C</span>
           <span>ChatNova</span>
         </div>
-        <div id="status-icon" class="status-icon is-loading" aria-hidden="true">
+        <div id="status-icon" class="status-icon" aria-hidden="true">
           <span class="checkmark"></span>
         </div>
         <p id="eyebrow" class="eyebrow">EMAIL VERIFICATION</p>
-        <h1 id="title">Verifying your email</h1>
-        <p id="message" class="message" role="status" aria-live="polite">
-          Please wait while we securely confirm your email address.
-        </p>
+        <h1 id="title">Confirm your email</h1>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+        <button id="action-button" class="button" type="button" hidden>Confirm</button>
+        <form id="reset-form" class="reset-form" hidden>
+          <label for="new-password">New password</label>
+          <input id="new-password" name="new-password" type="password" autocomplete="new-password" minlength="6" required>
+          <label for="confirm-password">Confirm new password</label>
+          <input id="confirm-password" name="confirm-password" type="password" autocomplete="new-password" minlength="6" required>
+          <button class="button" type="submit">Reset password</button>
+        </form>
         <button id="retry" class="button" type="button" hidden>Try again</button>
-        <p class="footer">You can close this page after verification is complete.</p>
+        <p class="footer">Only complete actions from an email you requested from ChatNova.</p>
       </section>
     </main>
     <noscript>

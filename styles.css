@@ -187,6 +187,43 @@ h1 {
   display: none;
 }
 
+.reset-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 22px;
+  text-align: left;
+}
+
+.reset-form[hidden] {
+  display: none;
+}
+
+.reset-form label {
+  color: #33496e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.reset-form input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 13px;
+  border: 1px solid #ccd8eb;
+  border-radius: 11px;
+  background: #fff;
+  color: #17233c;
+  font: inherit;
+}
+
+.reset-form input:focus-visible {
+  border-color: #4285f4;
+  outline: 3px solid rgba(66, 133, 244, 0.18);
+}
+
+.reset-form .button {
+  justify-self: center;
+}
+
 .footer {
   margin: 34px 0 0;
   color: #8290a8;
