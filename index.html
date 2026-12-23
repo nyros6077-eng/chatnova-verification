@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://identitytoolkit.googleapis.com; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+    <meta name="description" content="Complete your ChatNova email verification.">
+    <title>Verify your email | ChatNova</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./verify.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-labelledby="title">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>ChatNova</span>
+        </div>
+        <div id="status-icon" class="status-icon is-loading" aria-hidden="true">
+          <span class="checkmark"></span>
+        </div>
+        <p id="eyebrow" class="eyebrow">EMAIL VERIFICATION</p>
+        <h1 id="title">Verifying your email</h1>
+        <p id="message" class="message" role="status" aria-live="polite">
+          Please wait while we securely confirm your email address.
+        </p>
+        <button id="retry" class="button" type="button" hidden>Try again</button>
+        <p class="footer">You can close this page after verification is complete.</p>
+      </section>
+    </main>
+    <noscript>
+      <p class="noscript">JavaScript is required to complete email verification. Please enable it and reopen the link.</p>
+    </noscript>
+  </body>
+</html>
